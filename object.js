@@ -1,3 +1,4 @@
+
 const myobj = {
     state1 : "M.P.", 
     state2 : "Gujarat", 
@@ -20,3 +21,4 @@ for (const key in programming) {
 for (const key in programming) {
     console.log(programming[key]);
 }
+

@@ -1,3 +1,4 @@
+
 //FOR EACH LOOP 
 const companies = ["Samsung", "Apple", "OnePlus", "Huawei", "Nothing"];
 

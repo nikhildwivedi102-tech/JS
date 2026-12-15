@@ -39,8 +39,3 @@ function returnSecValue(arr){
 // 2 ways to call: -
 console.log(returnSecValue(myarr));
 console.log(returnSecValue([50,70,40,90]));
- 
-
-
-
-
